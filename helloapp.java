@@ -56,7 +56,7 @@ System.out.println("hello world");
         }
     }
 }*/
-public class helloapp {
+/*public class helloapp {
     public static void main(String[] args) {
 
         // If no arguments → default message
@@ -74,6 +74,20 @@ public class helloapp {
             result = result.substring(0, result.length() - 2);
 
             System.out.println("Hello, " + result + "!");
+        }
+    }
+}*/
+public class helloapp {
+    public static void main(String[] args) {
+
+        // If no arguments → default message
+        if (args.length == 0) {
+            System.out.println("Hello, World!");
+        } else {
+            // Join all names with comma and space
+            String names = String.join(", ", args);
+
+            System.out.println("Hello, " + names + "!");
         }
     }
 }
